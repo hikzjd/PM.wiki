@@ -1,6 +1,3 @@
-Welcome to the PM wiki!
-Test Wiki!
-
 1.study local git
  git init
  git status
